@@ -34,7 +34,7 @@ export default function About() {
             About <span className="text-blue-600 dark:text-blue-400">SellerPrice</span>
           </h1>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            A free, no-signup-required tool built for Indian e-commerce sellers who want to maximize their profit margins across multiple marketplaces.
+            A free, no-signup-required tool built for Indian e-commerce sellers who want to maximize their profit margins across multiple marketplaces. Price Smarter. Earn Better.
           </p>
         </div>
 
