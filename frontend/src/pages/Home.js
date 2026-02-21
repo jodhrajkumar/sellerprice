@@ -168,7 +168,7 @@ export default function Home() {
               <ResultsDashboard results={results} currency={currency} />
 
               {/* In-content ad */}
-              <AdPlaceholder id="ad-in-content" className="h-[120px]" />
+              <AdPlaceholder id="ad-in-content" format="fluid" className="min-h-[120px]" />
 
               {/* Chart */}
               {results && results.costBreakdown && results.costBreakdown.length > 0 && (
