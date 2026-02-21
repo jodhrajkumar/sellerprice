@@ -13,7 +13,7 @@ export function Footer() {
                 <Calculator className="w-4 h-4 text-white" strokeWidth={2} />
               </div>
               <span className="font-heading font-bold text-foreground">
-                PriceCalc<span className="text-blue-600 dark:text-blue-400">.pro</span>
+                Seller<span className="text-blue-600 dark:text-blue-400">Price</span>
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
