@@ -1,6 +1,6 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { TrendingUp, TrendingDown, AlertTriangle, IndianRupee, Target, BarChart3, ArrowDownRight, ShieldCheck } from 'lucide-react';
+import { TrendingUp, TrendingDown, AlertTriangle, IndianRupee, Target, BarChart3, ArrowDownRight, ShieldCheck, Receipt, Tags, CreditCard, RefreshCw } from 'lucide-react';
 import { CURRENCY_SYMBOLS } from '@/utils/marketplaceDefaults';
 
 function MetricCard({ label, value, icon: Icon, type = 'neutral', prefix = '', suffix = '', testId }) {
