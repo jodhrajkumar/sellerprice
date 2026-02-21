@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Calculator } from 'lucide-react';
+import { AdPlaceholder } from './AdPlaceholder';
 
 export function Footer() {
   return (
