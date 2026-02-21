@@ -17,7 +17,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Free calculator for Amazon, Flipkart & Meesho sellers to find the ideal selling price and maximize profit.
+              Free calculator for Amazon, Flipkart & Meesho sellers to find the ideal selling price and maximize profit. Price Smarter. Earn Better.
             </p>
           </div>
 
