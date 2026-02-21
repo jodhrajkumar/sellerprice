@@ -179,7 +179,7 @@ export default function Home() {
 
           {/* Sidebar ad on wide screens */}
           <div className="hidden xl:block fixed right-4 top-1/2 -translate-y-1/2 w-[160px]">
-            <AdPlaceholder id="ad-sidebar" className="h-[600px] w-[160px]" label="Ad Space" />
+            <AdPlaceholder id="ad-sidebar" format="vertical" className="min-h-[600px] w-[160px]" />
           </div>
         </div>
       </section>
