@@ -30,9 +30,9 @@ export function Navbar() {
             </div>
             <div className="hidden sm:block">
               <span className="font-heading font-bold text-foreground text-base tracking-tight">
-                PriceCalc
+                Seller
               </span>
-              <span className="text-blue-600 dark:text-blue-400 font-heading font-bold text-base">.pro</span>
+              <span className="text-blue-600 dark:text-blue-400 font-heading font-bold text-base">Price</span>
             </div>
           </Link>
 
