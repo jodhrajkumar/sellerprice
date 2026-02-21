@@ -44,7 +44,7 @@ export function Footer() {
 
         <div className="border-t border-slate-200 dark:border-slate-800 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-muted-foreground">
-            {new Date().getFullYear()} PriceCalc.pro. Free to use. No login required.
+            {new Date().getFullYear()} SellerPrice. Free to use. No login required.
           </p>
           <p className="text-xs text-muted-foreground">
             Results are indicative. Verify with your marketplace dashboard.
