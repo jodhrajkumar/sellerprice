@@ -64,7 +64,7 @@ export default function About() {
             Selling online in India is exciting, but pricing can be a maze. Between marketplace commissions, GST compliance, payment gateway fees, and the unpredictability of returns, many sellers end up underpricing their products - leading to razor-thin margins or even losses.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            PriceCalc.pro was built to solve this exact problem. We created a simple, powerful calculator that takes every cost into account and shows you the exact selling price needed to hit your profit targets.
+            SellerPrice was built to solve this exact problem. We created a simple, powerful calculator that takes every cost into account and shows you the exact selling price needed to hit your profit targets.
           </p>
           <p className="text-muted-foreground leading-relaxed">
             Whether you sell on Amazon, Flipkart, or Meesho, our tool gives you clarity in seconds. No signup, no subscription - just instant, accurate results.
