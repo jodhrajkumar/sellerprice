@@ -31,7 +31,7 @@ export default function About() {
         {/* Hero */}
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold tracking-tight text-foreground mb-4">
-            About <span className="text-blue-600 dark:text-blue-400">PriceCalc.pro</span>
+            About <span className="text-blue-600 dark:text-blue-400">SellerPrice</span>
           </h1>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             A free, no-signup-required tool built for Indian e-commerce sellers who want to maximize their profit margins across multiple marketplaces.
