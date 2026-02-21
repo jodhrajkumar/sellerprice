@@ -106,7 +106,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Top banner ad */}
-      <AdPlaceholder id="ad-header" className="h-[90px] max-w-7xl mx-auto mt-4 mx-4 md:mx-auto" />
+      <AdPlaceholder id="ad-header" format="horizontal" className="max-w-7xl mx-auto mt-4 px-4 md:px-6 min-h-[90px]" />
 
       {/* Hero Section */}
       <section className="pt-8 pb-4 px-4 md:px-6" data-testid="hero-section">
