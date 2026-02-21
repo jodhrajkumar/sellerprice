@@ -162,7 +162,6 @@ export function ResultsDashboard({ results, currency }) {
 }
 
 function DetailRow({ label, value, icon: Icon, isHighlight, isSuccess, isDanger, isBold }) {
-  const { Receipt, Tags, CreditCard, RefreshCw } = require('lucide-react');
   return (
     <div className="flex items-center justify-between py-1">
       <div className="flex items-center gap-2">
