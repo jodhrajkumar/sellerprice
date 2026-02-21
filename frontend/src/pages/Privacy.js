@@ -11,7 +11,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-xl font-heading font-semibold text-foreground mb-3">1. Information We Collect</h2>
             <p className="text-muted-foreground leading-relaxed text-sm">
-              PriceCalc.pro is a client-side tool. All calculations are performed in your browser. We do not collect, store, or transmit any personal data or calculation inputs to any server. Your inputs are stored locally in your browser's localStorage for convenience.
+              SellerPrice is a client-side tool. All calculations are performed in your browser. We do not collect, store, or transmit any personal data or calculation inputs to any server. Your inputs are stored locally in your browser's localStorage for convenience.
             </p>
           </section>
 
