@@ -208,10 +208,10 @@ export function InputForm({ inputs, setInputs, onReset, currency, setCurrency })
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="INR">INR (\u20B9)</SelectItem>
+            <SelectItem value="INR">INR (&#8377;)</SelectItem>
             <SelectItem value="USD">USD ($)</SelectItem>
-            <SelectItem value="EUR">EUR (\u20AC)</SelectItem>
-            <SelectItem value="GBP">GBP (\u00A3)</SelectItem>
+            <SelectItem value="EUR">EUR (&euro;)</SelectItem>
+            <SelectItem value="GBP">GBP (&pound;)</SelectItem>
           </SelectContent>
         </Select>
         <Button
