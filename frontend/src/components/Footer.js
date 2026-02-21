@@ -54,10 +54,8 @@ export function Footer() {
       </div>
 
       {/* Footer ad slot */}
-      <div id="ad-slot-footer" data-testid="ad-slot-footer" className="max-w-7xl mx-auto px-4 pb-6">
-        <div className="border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-lg h-[90px] flex items-center justify-center text-xs text-muted-foreground">
-          <span className="opacity-40">Ad Space - Footer Banner</span>
-        </div>
+      <div className="max-w-7xl mx-auto px-4 pb-6">
+        <AdPlaceholder id="ad-footer" format="horizontal" className="min-h-[90px]" />
       </div>
     </footer>
   );
