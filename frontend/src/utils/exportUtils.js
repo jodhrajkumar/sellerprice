@@ -133,7 +133,7 @@ export function exportExcel(results, inputs, marketplace, currency) {
  */
 export async function copyResults(results, inputs, marketplace, currency) {
   const sym = currency;
-  const text = `E-Commerce Selling Price Calculator - ${marketplace}
+  const text = `SellerPrice - ${marketplace}
 ═══════════════════════════════════════
 Inputs:
   Product Cost: ${sym}${inputs.productCost}
