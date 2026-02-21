@@ -61,7 +61,7 @@ export default function Privacy() {
             <h2 className="text-xl font-heading font-semibold text-foreground mb-3">8. Contact Us</h2>
             <p className="text-muted-foreground leading-relaxed text-sm">
               If you have any questions about this Privacy Policy, please contact us at{' '}
-              <span className="text-blue-600 dark:text-blue-400 font-medium">contact@pricecalc.pro</span>.
+              <span className="text-blue-600 dark:text-blue-400 font-medium">contact@sellerprice.in</span>.
             </p>
           </section>
         </div>
