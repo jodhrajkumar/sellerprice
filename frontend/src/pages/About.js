@@ -110,7 +110,7 @@ export default function About() {
               Have feedback, feature requests, or found a bug? We would love to hear from you.
             </p>
             <p className="text-sm text-blue-600 dark:text-blue-400 font-medium">
-              contact@pricecalc.pro
+              contact@sellerprice.in
             </p>
           </CardContent>
         </Card>
