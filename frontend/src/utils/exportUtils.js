@@ -12,7 +12,7 @@ export function exportPDF(results, inputs, marketplace, currency) {
   // Title
   doc.setFontSize(20);
   doc.setTextColor(30, 64, 175);
-  doc.text('E-Commerce Selling Price Calculator', 14, 22);
+  doc.text('SellerPrice - Selling Price Calculator', 14, 22);
 
   doc.setFontSize(11);
   doc.setTextColor(100);
